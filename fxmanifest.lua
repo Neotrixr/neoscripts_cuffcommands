@@ -3,7 +3,7 @@ game 'gta5'
 
 author 'Frezzy'
 description 'Admin Cuff/Uncuff Script (ESX 1.13.4 + jobs_creator)'
-version '3.0.0'
+version '1.0.0'
 
 shared_scripts {
     '@es_extended/imports.lua',
